@@ -1,0 +1,16 @@
+{% extends 'layout.html' %}
+
+    {% block content %}
+    <h1>Email Page</h1>
+    <hr>
+    <a href="{% url 'homePage' %}">Home</a>
+    <br>
+    <br>
+    <form action="" method="post">
+        {% csrf_token %}
+        {{ TheEmailform.as_p }}
+        <button type="submit">Send Email</button>
+
+    
+    
+    {% endblock %}

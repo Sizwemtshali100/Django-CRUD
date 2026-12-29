@@ -1,0 +1,15 @@
+{% extends 'layout.html' %}
+
+    {% block content %}
+    <h1>Home Page</h1>
+    <hr>
+    <a href="{% url 'work' %}">Work</a> || <a href="{% url 'email' %}">Email</a>
+    <br>
+    <br>
+    {% for mydata in data %}
+
+    <a href="{% url 'Detailspage' id_page=mydata.id %}">{{mydata.TheName}}</a><br>
+
+    {% endfor %}
+    
+    {% endblock %}
