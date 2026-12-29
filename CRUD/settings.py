@@ -17,6 +17,7 @@ from dotenv import load_dotenv
 load_dotenv()  # Load environment variables from .env file
 
 RESEND_API_KEY_FOR_EMAIL = os.getenv("RESEND_API_KEY_FOR_EMAIL")
+SECRET_KEY = os.getenv("SECRET_KEY")
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -26,12 +27,12 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-v=(=!%tfqkva87ddk-+x%mn$htuelsb@j6%vhh^sap0)$jqr7!'
+#SECRET_KEY = 'django-insecure-v=(=!%tfqkva87ddk-+x%mn$htuelsb@j6%vhh^sap0)$jqr7!'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["13.245.79.128"]
 
 
 # Application definition
